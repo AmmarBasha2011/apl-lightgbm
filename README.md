@@ -1,6 +1,6 @@
 # مكتبة lightgbm للغة APL
 
-كلمات عربية للغة APL تلف lightgbm, lightgbm.basic, lightgbm.callback, lightgbm.compat, lightgbm.dask, lightgbm.engine, lightgbm.plotting, lightgbm.sklearn.
+كلمات عربية للغة APL تلف lightgbm.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها lightgbm، lightgbm.basic، lightgbm.callback، lightgbm.compat، lightgbm.dask، lightgbm.engine، lightgbm.plotting، lightgbm.sklearn، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها lightgbm، فلازم تكون متسطبة:
 
 ```
-pip install lightgbm lightgbm.basic lightgbm.callback lightgbm.compat lightgbm.dask lightgbm.engine lightgbm.plotting lightgbm.sklearn
+pip install lightgbm
 ```
 
 ## الكلمات اللي بتضيفها
@@ -168,4 +168,4 @@ pip install lightgbm lightgbm.basic lightgbm.callback lightgbm.compat lightgbm.d
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي lightgbm، lightgbm.basic، lightgbm.callback، lightgbm.compat، lightgbm.dask، lightgbm.engine، lightgbm.plotting، lightgbm.sklearn، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي lightgbm، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.

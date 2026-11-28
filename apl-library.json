@@ -2,19 +2,12 @@
   "name": "lightgbm",
   "version": "1.0.0",
   "title": "مكتبة lightgbm للغة APL",
-  "description": "كلمات عربية للغة APL تلف lightgbm, lightgbm.basic, lightgbm.callback, lightgbm.compat, lightgbm.dask, lightgbm.engine, lightgbm.plotting, lightgbm.sklearn.",
+  "description": "كلمات عربية للغة APL تلف lightgbm.",
   "entry": "lightgbm_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "lightgbm",
-    "lightgbm.basic",
-    "lightgbm.callback",
-    "lightgbm.compat",
-    "lightgbm.dask",
-    "lightgbm.engine",
-    "lightgbm.plotting",
-    "lightgbm.sklearn"
+    "lightgbm"
   ],
   "keywords": [
     "apl",
