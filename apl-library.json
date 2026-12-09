@@ -1,18 +1,19 @@
 {
-  "name": "lightgbm",
-  "version": "1.0.0",
-  "title": "مكتبة lightgbm للغة APL",
-  "description": "كلمات عربية للغة APL تلف lightgbm.",
-  "entry": "lightgbm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lightgbm"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lightgbm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lightgbm"
+ "name": "lightgbm",
+ "version": "1.0.0",
+ "title": "مكتبة lightgbm للغة APL",
+ "description": "كلمات عربية للغة APL تلف lightgbm.",
+ "entry": "lightgbm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lightgbm"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lightgbm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lightgbm",
+ "package": "lightgbm"
 }
