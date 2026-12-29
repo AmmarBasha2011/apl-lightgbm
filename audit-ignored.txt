@@ -3,3 +3,4 @@
 # مفيش إصلاح منشور للحزم اللي تحت، فالثغرة بتتسجّل باسمها بدل ما الفحص يفضل أحمر.
 # مراجعة القائمة: 2027-03-31
 CVE-2026-137940	pillow 13.0.0	لا يوجد إصلاح منشور	ImageMath القسمة أو المود بتسبب hardware exception (CVSS 4.0، محلي وتعقيد عالي). pillow 13.0.0 آخر إصدار على PyPI، والشرط في apl-library.json هو pillow>=13.0.0 فهياخد الإصلاح أول ما ينزل.	2026-12-28
+CVE-2026-92786	lightgbm 4.7.0	لا يوجد إصلاح منشور	no upstream fix version as of 2026-12-29. GHSA-fhjh-xqqj-cjf5 (عالية، CVSS 7.8): موديلات نصية مصنوعة بتسبب كتابة خارج الحدود وقت SHAP prediction. lightgbm 4.7.0 آخر إصدار على PyPI، والشرط في apl-library.json هو lightgbm بدون تثبيت، فهياخد الإصلاح أول ما ينزل. يتعاد فحصه شهرياً - re-check monthly until a fix version exists.	2026-12-29
